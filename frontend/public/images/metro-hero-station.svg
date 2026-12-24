@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Modern underground metro train arriving at an illuminated platform">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="55%" stop-color="#0b172a"/>
+      <stop offset="100%" stop-color="#06101f"/>
+    </linearGradient>
+    <linearGradient id="ceilingGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="platformFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111d32"/>
+      <stop offset="100%" stop-color="#08101e"/>
+    </linearGradient>
+    <linearGradient id="trainBody" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="40%" stop-color="#334155"/>
+      <stop offset="78%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="trainNose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="45%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="cyanStrip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="60%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <radialGradient id="headlightL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightBeam" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgSky)"/>
+
+  <!-- Vaulted station ceiling ribs converging to vanishing point (920, 340) -->
+  <g stroke="#1e293b" stroke-width="2" fill="none" opacity="0.75">
+    <path d="M 0,110 Q 520,25 1280,190"/>
+    <path d="M 0,160 Q 560,80 1280,220"/>
+    <path d="M 0,220 Q 600,150 1280,255"/>
+    <line x1="120" y1="0" x2="920" y2="340"/>
+    <line x1="360" y1="0" x2="920" y2="340"/>
+    <line x1="640" y1="0" x2="920" y2="340"/>
+    <line x1="920" y1="0" x2="920" y2="340"/>
+    <line x1="1180" y1="0" x2="920" y2="340"/>
+  </g>
+
+  <!-- Overhead LED linear ceiling strips -->
+  <g filter="url(#softGlow)" opacity="0.9">
+    <polygon points="170,0 230,0 890,320 882,322" fill="url(#ceilingGlow)"/>
+    <polygon points="480,0 530,0 912,320 905,322" fill="#22d3ee" opacity="0.22"/>
+    <polygon points="820,0 855,0 928,320 922,322" fill="#14b8a6" opacity="0.18"/>
+  </g>
+  <line x1="505" y1="0" x2="909" y2="320" stroke="#67e8f9" stroke-width="3" opacity="0.85"/>
+  <line x1="205" y1="0" x2="886" y2="320" stroke="#22d3ee" stroke-width="2" opacity="0.55"/>
+
+  <!-- Background glass station wall -->
+  <rect x="0" y="250" width="1280" height="190" fill="#091324" opacity="0.65"/>
+  <g stroke="#1b2b44" stroke-width="2">
+    <line x1="100" y1="250" x2="100" y2="440"/>
+    <line x1="260" y1="250" x2="260" y2="440"/>
+    <line x1="420" y1="250" x2="420" y2="440"/>
+    <line x1="580" y1="250" x2="580" y2="440"/>
+    <line x1="740" y1="250" x2="740" y2="440"/>
+    <line x1="1080" y1="250" x2="1080" y2="440"/>
+  </g>
+
+  <!-- Tunnel dark opening on right -->
+  <ellipse cx="965" cy="360" rx="190" ry="118" fill="#030712" stroke="#1e293b" stroke-width="6"/>
+  <ellipse cx="965" cy="360" rx="165" ry="98" fill="none" stroke="#0e7490" stroke-width="2" opacity="0.45"/>
+
+  <!-- Track bed -->
+  <polygon points="0,468 970,400 1280,415 1280,720 0,720" fill="#050a14"/>
+  <!-- Rails -->
+  <g stroke="#334155" stroke-width="3">
+    <line x1="45" y1="720" x2="940" y2="410"/>
+    <line x1="295" y1="720" x2="975" y2="410"/>
+  </g>
+  <line x1="170" y1="720" x2="958" y2="410" stroke="#0f172a" stroke-width="14"/>
+
+  <!-- Sleek Metro Train arriving in perspective -->
+  <polygon points="1030,455 1280,470 1280,580 990,515" fill="url(#lightBeam)" opacity="0.5"/>
+  <!-- Train side body -->
+  <polygon points="0,192 842,300 842,462 0,512" fill="url(#trainBody)"/>
+  <!-- Train accent stripe -->
+  <polygon points="0,378 842,390 842,402 0,404" fill="url(#cyanStrip)"/>
+  <!-- Second subtle blue stripe -->
+  <polygon points="0,412 842,406 842,414 0,424" fill="#2563eb" opacity="0.85"/>
+  <!-- Roof curve -->
+  <polygon points="0,192 842,300 885,307 0,170" fill="#0f172a"/>
+  <polygon points="0,192 842,300 846,304 0,198" fill="#67e8f9" opacity="0.35"/>
+
+  <!-- Windows along train cars -->
+  <g fill="#081426" stroke="#475569" stroke-width="2">
+    <polygon points="40,255 190,268 190,362 40,365"/>
+    <polygon points="225,271 335,280 335,365 225,364"/>
+    <polygon points="365,283 475,292 475,367 365,366"/>
+    <polygon points="505,294 600,301 600,369 505,368"/>
+    <polygon points="628,303 710,310 710,372 628,370"/>
+    <polygon points="732,312 800,318 800,374 732,372"/>
+  </g>
+  <!-- Interior warm-cyan window highlights -->
+  <g fill="#22d3ee" opacity="0.16">
+    <polygon points="48,263 182,275 182,298 48,292"/>
+    <polygon points="232,278 328,286 328,306 232,300"/>
+    <polygon points="372,290 468,298 468,314 372,308"/>
+    <polygon points="512,300 594,307 594,321 512,316"/>
+  </g>
+
+  <!-- Train aerodynamic nose -->
+  <path d="M 842,300 L 920,316 C 958,332 978,378 972,428 C 966,458 946,472 910,474 L 842,462 Z" fill="url(#trainNose)" stroke="#334155" stroke-width="2"/>
+  <!-- Driver windshield -->
+  <path d="M 856,318 L 916,330 C 942,340 956,365 954,394 L 856,386 Z" fill="#071224" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+  <!-- Glowing LED headlights -->
+  <circle cx="942" cy="432" r="24" fill="url(#headlightL)"/>
+  <circle cx="888" cy="430" r="20" fill="url(#headlightL)"/>
+  <rect x="932" y="427" width="18" height="8" rx="4" fill="#f0f9ff"/>
+  <rect x="880" y="426" width="16" height="7" rx="3.5" fill="#e0f2fe"/>
+
+  <!-- Platform Deck (right/bottom foreground) -->
+  <polygon points="440,720 1020,446 1280,462 1280,720" fill="url(#platformFloor)"/>
+  <!-- Glowing teal platform edge safety strip -->
+  <line x1="452" y1="720" x2="1022" y2="448" stroke="#22d3ee" stroke-width="5" filter="url(#softGlow)"/>
+  <line x1="452" y1="720" x2="1022" y2="448" stroke="#cffafe" stroke-width="1.5"/>
+  <!-- Yellow tactile dots strip -->
+  <line x1="482" y1="720" x2="1032" y2="452" stroke="#f59e0b" stroke-width="4" stroke-dasharray="10 10" opacity="0.55"/>
+
+  <!-- Subtle architectural floor grid lines -->
+  <g stroke="#1e293b" stroke-width="1.5" opacity="0.45">
+    <line x1="650" y1="720" x2="1070" y2="455"/>
+    <line x1="890" y1="720" x2="1140" y2="459"/>
+    <line x1="1120" y1="720" x2="1220" y2="462"/>
+    <line x1="620" y1="640" x2="1280" y2="660"/>
+    <line x1="775" y1="560" x2="1280" y2="575"/>
+    <line x1="910" y1="495" x2="1280" y2="508"/>
+  </g>
+
+  <!-- Subtle commuter silhouettes on platform -->
+  <g fill="#0f172a" opacity="0.88">
+    <!-- Person 1 -->
+    <circle cx="885" cy="500" r="8"/>
+    <path d="M 874,512 L 896,512 L 899,555 L 892,555 L 890,590 L 880,590 L 878,555 L 871,555 Z"/>
+    <!-- Person 2 -->
+    <circle cx="945" cy="492" r="7"/>
+    <path d="M 936,502 L 954,502 L 956,540 L 951,540 L 949,572 L 941,572 L 939,540 L 934,540 Z"/>
+    <!-- Person 3 (closer) -->
+    <circle cx="1095" cy="492" r="10"/>
+    <path d="M 1080,506 L 1110,506 L 1113,562 L 1105,562 L 1103,618 L 1087,618 L 1085,562 L 1077,562 Z"/>
+    <!-- Person 4 -->
+    <circle cx="1152" cy="502" r="9"/>
+    <path d="M 1139,515 L 1165,515 L 1168,566 L 1161,566 L 1159,612 L 1145,612 L 1143,566 L 1136,566 Z"/>
+  </g>
+
+  <!-- Soft reflection on polished floor -->
+  <polygon points="0,512 842,462 820,560 0,620" fill="#22d3ee" opacity="0.06"/>
+  <rect width="1280" height="720" fill="url(#bgSky)" opacity="0.18"/>
+</svg>

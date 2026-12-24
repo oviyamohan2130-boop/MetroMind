@@ -1,0 +1,32 @@
+{
+  "modelVersion": "demand-rf-v1-synthetic",
+  "samplesTotal": 7200,
+  "trainSamples": 5760,
+  "testSamples": 1440,
+  "evaluationMetrics": {
+    "mae": 42.777,
+    "rmse": 72.329,
+    "r2Score": 0.9868
+  },
+  "perIntervalMetrics": {
+    "15": {
+      "mae": 18.041,
+      "rmse": 27.303,
+      "r2Score": 0.9841,
+      "samples": 463
+    },
+    "30": {
+      "mae": 41.224,
+      "rmse": 65.254,
+      "r2Score": 0.9758,
+      "samples": 503
+    },
+    "60": {
+      "mae": 68.588,
+      "rmse": 103.181,
+      "r2Score": 0.984,
+      "samples": 474
+    }
+  },
+  "disclaimer": "Trained strictly on synthetic passenger demand data for hackathon demonstration. Not validated for real-world transit operations."
+}

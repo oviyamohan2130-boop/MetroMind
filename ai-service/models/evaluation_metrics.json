@@ -1,0 +1,30 @@
+{
+  "modelVersion": "rf-v1-synthetic",
+  "samplesTotal": 6000,
+  "trainSamples": 4800,
+  "testSamples": 1200,
+  "positiveRate": 0.1943,
+  "accuracy": 0.9825,
+  "precision": 0.9609,
+  "recall": 0.9485,
+  "f1Score": 0.9546,
+  "confusionMatrix": [
+    [
+      958,
+      9
+    ],
+    [
+      12,
+      221
+    ]
+  ],
+  "featureImportances": {
+    "motorTempC": 0.1873,
+    "brakePressureBar": 0.2332,
+    "vibrationMmS": 0.2839,
+    "doorFaultCount": 0.0114,
+    "mileageKm": 0.0757,
+    "hoursSinceMaintenance": 0.2084
+  },
+  "disclaimer": "Trained strictly on synthetic telemetry for hackathon demonstration. Not validated for real-world metro safety or maintenance decisions."
+}

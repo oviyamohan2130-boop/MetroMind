@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Modern metro operations control center with wall displays">
+  <defs>
+    <linearGradient id="wallBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="100%" stop-color="#0c182c"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e38"/>
+      <stop offset="100%" stop-color="#071224"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#wallBg)"/>
+  <rect width="960" height="540" fill="url(#ambient)"/>
+
+  <!-- Ceiling acoustic louvers -->
+  <g stroke="#162238" stroke-width="2">
+    <line x1="0" y1="24" x2="960" y2="24"/>
+    <line x1="0" y1="48" x2="960" y2="48"/>
+    <line x1="120" y1="36" x2="320" y2="36" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <line x1="640" y1="36" x2="840" y2="36" stroke="#14b8a6" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- Large Curved Control Center Video Wall -->
+  <g>
+    <!-- Center wide transit map screen -->
+    <rect x="210" y="92" width="540" height="220" rx="8" fill="url(#screenGlow)" stroke="#1e3a5f" stroke-width="3"/>
+    <!-- Subtle grid inside center screen -->
+    <g stroke="#112640" stroke-width="1">
+      <line x1="210" y1="147" x2="750" y2="147"/>
+      <line x1="210" y1="202" x2="750" y2="202"/>
+      <line x1="210" y1="257" x2="750" y2="257"/>
+      <line x1="345" y1="92" x2="345" y2="312"/>
+      <line x1="480" y1="92" x2="480" y2="312"/>
+      <line x1="615" y1="92" x2="615" y2="312"/>
+    </g>
+    <!-- Blue & Red abstract transit lines -->
+    <path d="M 245,140 L 365,165 L 480,202 L 595,175 L 715,130" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 245,270 L 370,235 L 480,202 L 590,238 L 715,275" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+    <!-- Nodes -->
+    <g fill="#081426" stroke="#22d3ee" stroke-width="3">
+      <circle cx="245" cy="140" r="6"/><circle cx="365" cy="165" r="6"/>
+      <circle cx="480" cy="202" r="9" stroke-width="4"/><circle cx="595" cy="175" r="6"/><circle cx="715" cy="130" r="6"/>
+      <circle cx="245" cy="270" r="6"/><circle cx="370" cy="235" r="6"/>
+      <circle cx="590" cy="238" r="6"/><circle cx="715" cy="275" r="6"/>
+    </g>
+    <!-- Active train markers -->
+    <rect x="292" y="144" width="22" height="11" rx="3" fill="#22d3ee"/>
+    <rect x="525" y="181" width="22" height="11" rx="3" fill="#14b8a6"/>
+    <rect x="405" y="216" width="22" height="11" rx="3" fill="#f59e0b"/>
+    <rect x="642" y="249" width="22" height="11" rx="3" fill="#22d3ee"/>
+
+    <!-- Left side telemetry screen -->
+    <polygon points="48,108 192,94 192,310 48,296" fill="url(#screenGlow)" stroke="#1e3a5f" stroke-width="2.5"/>
+    <g fill="#14b8a6" opacity="0.75">
+      <rect x="68" y="148" width="16" height="62" rx="2"/>
+      <rect x="92" y="132" width="16" height="78" rx="2"/>
+      <rect x="116" y="158" width="16" height="52" rx="2"/>
+      <rect x="140" y="122" width="16" height="88" rx="2" fill="#22d3ee"/>
+      <rect x="164" y="142" width="14" height="68" rx="2" fill="#3b82f6"/>
+    </g>
+    <rect x="68" y="230" width="106" height="8" rx="3" fill="#1e293b"/>
+    <rect x="68" y="230" width="76" height="8" rx="3" fill="#22d3ee"/>
+    <rect x="68" y="248" width="106" height="8" rx="3" fill="#1e293b"/>
+    <rect x="68" y="248" width="54" height="8" rx="3" fill="#14b8a6"/>
+    <rect x="68" y="266" width="106" height="8" rx="3" fill="#1e293b"/>
+    <rect x="68" y="266" width="88" height="8" rx="3" fill="#f59e0b"/>
+
+    <!-- Right side health & forecasting screen -->
+    <polygon points="768,94 912,108 912,296 768,310" fill="url(#screenGlow)" stroke="#1e3a5f" stroke-width="2.5"/>
+    <path d="M 784,225 Q 815,190 842,198 T 896,142" fill="none" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M 784,242 Q 815,230 842,216 T 896,188" fill="none" stroke="#14b8a6" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="808" cy="146" r="18" fill="none" stroke="#14b8a6" stroke-width="5" stroke-dasharray="78 36"/>
+    <circle cx="868" cy="146" r="18" fill="none" stroke="#f59e0b" stroke-width="5" stroke-dasharray="48 66"/>
+    <rect x="784" y="262" width="110" height="22" rx="4" fill="#0f2942"/>
+  </g>
+
+  <!-- Operator Console Row (Foreground) -->
+  <polygon points="0,425 960,425 960,540 0,540" fill="#070e1b"/>
+  <path d="M 90,418 Q 480,382 870,418 L 920,468 Q 480,432 40,468 Z" fill="#111d32" stroke="#1f304d" stroke-width="2"/>
+  <!-- Console ambient cyan strip -->
+  <path d="M 65,456 Q 480,420 895,456" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.5"/>
+
+  <!-- Small dual monitors on desk -->
+  <g fill="#0c1c33" stroke="#334155" stroke-width="2">
+    <rect x="195" y="366" width="84" height="44" rx="4"/>
+    <rect x="290" y="362" width="84" height="44" rx="4"/>
+    <rect x="438" y="352" width="84" height="44" rx="4"/>
+    <rect x="586" y="362" width="84" height="44" rx="4"/>
+    <rect x="681" y="366" width="84" height="44" rx="4"/>
+  </g>
+  <g fill="#22d3ee" opacity="0.3">
+    <rect x="204" y="374" width="66" height="6" rx="2"/>
+    <rect x="299" y="370" width="52" height="6" rx="2"/>
+    <rect x="447" y="360" width="66" height="12" rx="2"/>
+    <rect x="595" y="370" width="58" height="6" rx="2"/>
+    <rect x="690" y="374" width="44" height="6" rx="2"/>
+  </g>
+
+  <!-- Operator silhouettes -->
+  <g fill="#091322">
+    <circle cx="282" cy="402" r="18"/>
+    <path d="M 244,492 C 244,442 260,424 282,424 C 304,424 320,442 320,492 Z"/>
+    <circle cx="480" cy="392" r="20"/>
+    <path d="M 438,496 C 438,440 456,416 480,416 C 504,416 522,440 522,496 Z"/>
+    <circle cx="678" cy="402" r="18"/>
+    <path d="M 640,492 C 640,442 656,424 678,424 C 700,424 716,442 716,492 Z"/>
+  </g>
+</svg>
